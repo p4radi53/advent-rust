@@ -188,7 +188,7 @@ fn solve_part2(grids: &Vec<Grid>) -> usize {
 }
 
 fn main() {
-    let input = std::fs::read_to_string("input/10.txt").expect("couldn't open file");
+    let input = std::fs::read_to_string(concat!(env!("CARGO_MANIFEST_DIR"), "/input/10.txt")).expect("couldn't open file");
     let grids: Vec<Grid> = input.split("\n\n").map(Grid::parse).collect();
     let result_part1 = solve_part1(&grids);
     println!("Result of part 1: {}", result_part1);

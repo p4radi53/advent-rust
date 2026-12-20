@@ -155,7 +155,7 @@ fn coordinates(graph: &Graph, pair: [u32; 2]) -> HashMap<u32, Point> {
 }
 
 fn main() {
-    let input = BufReader::new(File::open("input/6.txt").expect("couldn't open file"));
+    let input = BufReader::new(File::open(concat!(env!("CARGO_MANIFEST_DIR"), "/input/6.txt")).expect("couldn't open file"));
     let graph = Graph::parse(input);
     let corners = graph.corners();
     let CentreInfo {

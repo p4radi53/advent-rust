@@ -131,7 +131,7 @@ fn recurse(point: &str, definitions: &HashMap<String, Definition>) -> Coordinate
     }
 }
 fn main() {
-    let input = BufReader::new(File::open("input/7.txt").expect("couldn't open file"));
+    let input = BufReader::new(File::open(concat!(env!("CARGO_MANIFEST_DIR"), "/input/7.txt")).expect("couldn't open file"));
     let definitions = parse_input(input);
     let pos = recurse("SHOVEL", &definitions);
     // let pos = recurse("X", &definitions, &reverse_index);

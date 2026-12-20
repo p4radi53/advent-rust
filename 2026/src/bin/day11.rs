@@ -100,7 +100,7 @@ fn parse_line2(line: &str, acc: i64) -> Result<i64, Box<dyn Error>> {
     Ok(apply(acc, x.parse()?))
 }
 fn main() {
-    let input = BufReader::new(File::open("input/11.txt").expect("couldn't open file"));
+    let input = BufReader::new(File::open(concat!(env!("CARGO_MANIFEST_DIR"), "/input/11.txt")).expect("couldn't open file"));
 
     let mut acc = 2026;
     for line in input.lines() {
