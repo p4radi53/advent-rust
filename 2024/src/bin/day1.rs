@@ -2,7 +2,7 @@ use std::collections::HashMap;
 use std::io::BufRead;
 use std::{fs::File, io::BufReader};
 
-pub fn calculate_day() {
+fn main() {
     let file = File::open(concat!(env!("CARGO_MANIFEST_DIR"), "/input/01.txt")).unwrap();
     let reader = BufReader::new(file);
 

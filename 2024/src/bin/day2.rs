@@ -1,7 +1,7 @@
 use std::io::BufRead;
 use std::{fs::File, io::BufReader};
 
-pub fn calculate_day() {
+fn main() {
     let file = File::open(concat!(env!("CARGO_MANIFEST_DIR"), "/input/02.txt")).unwrap();
     let reader = BufReader::new(file);
 
@@ -100,7 +100,7 @@ fn check_if_proper_order(
 
 #[cfg(test)]
 mod tests {
-    use crate::day02::check_if_proper_order;
+    use super::check_if_proper_order;
 
     #[test]
     fn test_one() {

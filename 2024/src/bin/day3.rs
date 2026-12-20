@@ -1,7 +1,7 @@
 use regex::Regex;
 use std::fs;
 
-pub fn calculate_day() {
+fn main() {
     let contents = fs::read_to_string(concat!(env!("CARGO_MANIFEST_DIR"), "/input/03.txt")).unwrap();
     println!("Result 1: {}", part_one(&contents));
     println!("Result 2: {}", part_two(&contents));
@@ -63,11 +63,11 @@ fn get_mul(match_: &str) -> (i32, i32) {
 
 #[cfg(test)]
 mod tests {
-    use crate::day03::reg;
+    use super::reg2;
 
     #[test]
     fn test_one() {
-        let re = reg();
+        let re = reg2();
         let x = re.find("don't()");
         assert_eq!(x.unwrap().as_str(), "don't()")
     }

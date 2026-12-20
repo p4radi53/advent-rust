@@ -1,14 +1,8 @@
-mod day_solver;
+pub mod day_solver;
 
-use day_solver::day10::Day10Solver;
 use day_solver::DaySolver;
-// hello 
-fn main() {
-    let solver = Day10Solver;
-    calculate_day(&solver);
-}
 
-fn calculate_day(day_solver: &dyn DaySolver) {
+pub fn run(day_solver: &dyn DaySolver) {
     let input_file = format!("{}/input/{:02}.txt", env!("CARGO_MANIFEST_DIR"), day_solver.day_number());
     println!("Using input file: {}", input_file);
 
